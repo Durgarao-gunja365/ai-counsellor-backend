@@ -38,7 +38,12 @@ app = FastAPI(title="AI Counsellor API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],  # frontend
+     allow_origins=[
+        "http://localhost:5173",
+        "https://aicouns.netlify.app",
+        "https://ai-counsellor-frontend-gules.vercel.app"
+    ],  # frontend
+   
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
